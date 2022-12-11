@@ -12,3 +12,8 @@ The research log is as the following:
 1. Random Missing (RM): the zero-entries of an imputation mask are sampled randomly according to a uniform distribution across all channels of the whole input sample
 2. Missing Not at Random (MNR): a missing random subset of $x_i$ in a $x_0$ at the $L$ dimension at a single $K$ for each $K$.
 3. Blackout missing (BM): a missing subset of $x_i$ in a $x_0$ at the $L$ dimension for all $K$
+
+## SSSD
+1. Two backbones: 
+  * DiffWave, a kind of diffusion models 
+  * CSDI
